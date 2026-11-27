@@ -1,16 +1,26 @@
-## Hi there 👋
+# Maj-05
 
-<!--
-**Maj-05/Maj-05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 独立开发者 · 游戏模组 · 机器人插件
 
-Here are some ideas to get you started:
+围绕游戏与聊天机器人做一些实用工具，也持续尝试 AI 扩展和自动化玩法。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧩 精选项目
+
+| 项目 | 简介 | 技术 |
+|---|---|---|
+| [Escape from Duckov 难度模组](https://github.com/Maj-05/Delta-Force-Classified-Top-Secret-Difficulty-Adapted-by-Duckov) | 自定义 AI 强度、物资爆率与隐藏分机制 | C# |
+| [Bilibili 链接解析](https://github.com/Maj-05/yunzai-plugin-bili) | 解析视频、专栏、动态和 QQ 分享卡片 | JavaScript · Yunzai |
+| [梗百科](https://github.com/Maj-05/memewiki-plugin) | 本地词库查询，内置 6696 条梗与缩写 | JavaScript · SQLite |
+| [Limbus Company 图鉴](https://github.com/Maj-05/yunzai-limbus-plugin) | 离线查询人格、E.G.O、敌人与饰品 | JavaScript · Yunzai |
+| [重返未来：1999 图鉴](https://github.com/Maj-05/r1999-plugin) | 离线角色、心相与物品查询 | JavaScript · Yunzai |
+| [Hunt 战绩查询](https://github.com/Maj-05/hunt-plugin) | 玩家数据查询，支持 CLI 与 HTTP API | Node.js |
+| [MOSS-Image 远程调用方案](https://github.com/Maj-05/moss-image-remote-render) | 本地 GPU 文生图服务部署与按需调用方案 | Python · FastAPI |
+
+## 🛠️ 技术
+
+`C#` `JavaScript` `Node.js` `Yunzai` `SQLite` `Python`
+
+## 🔗 Links
+
+- [所有公开项目](https://github.com/Maj-05?tab=repositories)
+- [作品集网站](https://maj-05.github.io/)
