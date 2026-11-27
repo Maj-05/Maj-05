@@ -15,6 +15,8 @@
 | [重返未来：1999 图鉴](https://github.com/Maj-05/r1999-plugin) | 离线角色、心相与物品查询 | JavaScript · Yunzai |
 | [Hunt 战绩查询](https://github.com/Maj-05/hunt-plugin) | 玩家数据查询，支持 CLI 与 HTTP API | Node.js |
 | [MOSS-Image 远程调用方案](https://github.com/Maj-05/moss-image-remote-render) | 本地 GPU 文生图服务部署与按需调用方案 | Python · FastAPI |
+| ChatAI 功能扩展（方法介绍） | 表情情绪分类、回复中断、主动对话、多模型与工具调用等方向 | Yunzai · LLM · MCP |
+| 鸭科夫模组实验（方法介绍） | 敌情提示、侦测与语音替换、地图信息控制、任务区域排序 | C# |
 
 ## 🛠️ 技术
 
