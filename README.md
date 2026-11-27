@@ -20,7 +20,7 @@
 
 ## 🛠️ 技术
 
-`C#` `JavaScript` `Node.js` `Yunzai` `SQLite` `Python``Html`
+`C#` `JavaScript` `Node.js` `Yunzai` `SQLite` `Python` `Html`
 
 ## 🔗 Links
 
