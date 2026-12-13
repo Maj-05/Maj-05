@@ -26,4 +26,4 @@
 
 - [所有公开项目](https://github.com/Maj-05?tab=repositories)
 - [作品集网站](https://maj-05.github.io/)
-- [Minecraft · YSM 模型档案馆](https://ysm.maj-05.workers.dev/)
+- [模型档案馆](https://ysm.maj-05.workers.dev/)
