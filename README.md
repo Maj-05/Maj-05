@@ -8,10 +8,11 @@
 
 | 项目 | 简介 | 技术 |
 |---|---|---|
+| [Luce Desktop](https://github.com/Maj-05/luce-desktop-public) | Windows 桌宠，支持自选模型、截图问答与文档总结 | Windows · AI |
 | [Escape from Duckov 难度模组](https://github.com/Maj-05/Delta-Force-Classified-Top-Secret-Difficulty-Adapted-by-Duckov) | 自定义 AI 强度、物资爆率与隐藏分机制 | C# |
 | [Bilibili 链接解析](https://github.com/Maj-05/yunzai-plugin-bili) | 解析视频、专栏、动态和 QQ 分享卡片 | JavaScript · Yunzai |
 | [梗百科](https://github.com/Maj-05/memewiki-plugin) | 本地词库查询，内置 6696 条梗与缩写 | JavaScript · SQLite |
-| [Limbus Company 图鉴](https://github.com/Maj-05/yunzai-limbus-plugin) | 离线查询人格、E.G.O、敌人与饰品 | JavaScript · Yunzai |
+| Limbus Company 图鉴 · [云崽版](https://github.com/Maj-05/yunzai-limbus-plugin) / [AstrBot 版](https://github.com/Maj-05/astrbot_plugin_limbus) | 离线查询人格、E.G.O、敌人与饰品，支持弱点反查 | Node.js · Python |
 | [重返未来：1999 图鉴](https://github.com/Maj-05/r1999-plugin) | 离线角色、心相与物品查询 | JavaScript · Yunzai |
 | [Hunt 战绩查询](https://github.com/Maj-05/hunt-plugin) | 玩家数据查询，支持 CLI 与 HTTP API | Node.js |
 | [MOSS-Image 远程调用方案](https://github.com/Maj-05/moss-image-remote-render) | 本地 GPU 文生图服务部署与按需调用方案 | Python · FastAPI |
