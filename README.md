@@ -25,6 +25,10 @@
 - [Release Audit](https://github.com/Maj-05/release-audit) · 发布前检查 ZIP 路径冲突和文件完整性，支持核对 SHA-256。
 - [Pocket Tools](https://github.com/Maj-05/dsh-cpp-tools) · 用 C++20 实现本地全文检索、二进制分析和文本转换。
 - [Pocket Reader](https://github.com/Maj-05/pocket-reader) · 在浏览器中离线阅读 EPUB 和 TXT，保存阅读进度。
+- [JSON Lens](https://github.com/Maj-05/json-lens-local) · 对比 JSON 结构，定位语法错误并复制 JSON Pointer。
+- [Sprite Sheet Lab](https://github.com/Maj-05/sprite-sheet-lab) · 将等尺寸 PNG 拼成图集，或按网格切分图集。
+- [FrameFlow](https://github.com/Maj-05/frameflow-local) · 排列 PNG 序列，逐帧调整时长并导出透明 APNG。
+- [Palette Lab](https://github.com/Maj-05/palette-lab-local) · 提取和编辑 PNG 色板，换色时保留每个像素的透明度。
 
 ## 🛠️ 技术
 
