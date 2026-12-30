@@ -29,6 +29,12 @@
 - [Sprite Sheet Lab](https://github.com/Maj-05/sprite-sheet-lab) · 将等尺寸 PNG 拼成图集，或按网格切分图集。
 - [FrameFlow](https://github.com/Maj-05/frameflow-local) · 排列 PNG 序列，逐帧调整时长并导出透明 APNG。
 - [Palette Lab](https://github.com/Maj-05/palette-lab-local) · 提取和编辑 PNG 色板，换色时保留每个像素的透明度。
+- [Prompt Blueprint](https://github.com/Maj-05/prompt-blueprint-local) · 用变量复用纯文本模板，检查缺失值和重复引用。
+- [Motion Ledger](https://github.com/Maj-05/motion-ledger-local) · 检查部分 Bedrock 风格动画 JSON 中骨骼轨道的关键帧时间。
+
+## 🎮 原创游戏
+
+- [灯塔航路 · Lantern Route](https://github.com/Maj-05/lantern-route) · 旋转航道，让灯光经过所有星标抵达锚港。共六关。
 
 ## 🛠️ 技术
 
