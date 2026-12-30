@@ -19,6 +19,13 @@
 | ChatAI 功能扩展（方法介绍） | 表情情绪分类、回复中断、主动对话、多模型与工具调用等方向 | Yunzai · LLM · MCP |
 | 鸭科夫模组实验（方法介绍） | 敌情提示、侦测与语音替换、地图信息控制、任务区域排序 | C# |
 
+## 🧰 本地开发工具
+
+- [Plugin Doctor](https://github.com/Maj-05/plugin-doctor) · 离线检查插件的 `package.json`，定位缺失的入口和导出文件。
+- [Release Audit](https://github.com/Maj-05/release-audit) · 发布前检查 ZIP 路径冲突和文件完整性，支持核对 SHA-256。
+- [Pocket Tools](https://github.com/Maj-05/dsh-cpp-tools) · 用 C++20 实现本地全文检索、二进制分析和文本转换。
+- [Pocket Reader](https://github.com/Maj-05/pocket-reader) · 在浏览器中离线阅读 EPUB 和 TXT，保存阅读进度。
+
 ## 🛠️ 技术
 
 `C#` `JavaScript` `Node.js` `Yunzai` `SQLite` `Python` `Html`
