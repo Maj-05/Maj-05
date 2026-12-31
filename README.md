@@ -32,10 +32,6 @@
 - [Prompt Blueprint](https://github.com/Maj-05/prompt-blueprint-local) · 用变量复用纯文本模板，检查缺失值和重复引用。
 - [Motion Ledger](https://github.com/Maj-05/motion-ledger-local) · 检查部分 Bedrock 风格动画 JSON 中骨骼轨道的关键帧时间。
 
-## 🎮 原创游戏
-
-- [灯塔航路 · Lantern Route](https://github.com/Maj-05/lantern-route) · 旋转航道，让灯光经过所有星标抵达锚港。共六关。
-
 ## 🛠️ 技术
 
 `C#` `JavaScript` `Node.js` `Yunzai` `SQLite` `Python` `Html`
